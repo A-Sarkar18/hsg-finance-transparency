@@ -37,7 +37,7 @@ Each reviewer scores each HSO from 1 (weak) to 5 (excellent) in three areas:
 |---|---|---|
 | Financial Stewardship | 30% | Itemized, realistic budgets; rollover used first; asking only for the gap |
 | Collaboration & Inclusion | 25% | Co-hosted events; open to all of Harris; broadens access |
-| Impact | 45% | Clear policy substance; strong reach for the cost; fills a gap no other HSO covers |
+| Impact | 45% | Scored on three questions: **who does it serve** (the community the event is built for); **what does it deliver** (learning, connection, careers or policy engagement for that community); **does it fill a gap** (something Harris students wouldn't get otherwise) |
 
 An **automatic reviewer** scores every HSO from its own application data and counts as one voice:
 
