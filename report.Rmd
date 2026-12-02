@@ -59,6 +59,12 @@ Each committee member reviews roughly 120 events per quarter, and we evaluate ev
 
 We score impact holistically, not by size alone. Events designed for smaller communities are valued just as much as large ones when they serve their audience well.
 
+Collaboration & Inclusion is scored from the application. Starting with Winter 2027 requests, it starts at 1, then:
+
+* +1 per event with a collaborator from outside Harris, or a speaker or guest from a community [underrepresented](https://teaching.uchicago.edu/resources/diversity-learning-and-inclusive-pedagogy) in policy (race, ethnicity, gender, LGBTQ+, ability, class and more).
+* +0.5 per event co-hosted by another HSO (both HSOs should list each other).
+* The maximum is 5.
+
 Our goal is to channel that creativity into tangible benefits for Harris students today and to build an open, curious, evidence-driven culture that carries forward to future cohorts.
 
 ## How funding works
