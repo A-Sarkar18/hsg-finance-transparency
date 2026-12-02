@@ -84,3 +84,12 @@ table {
   overflow-x: auto;
 }
 .formula p { margin: 0; }
+
+a.cta {
+  display: block; max-width: 640px; margin: 12px 0 20px; padding: 16px 20px;
+  background: #800000; color: #fff; text-decoration: none; border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.12); transition: background .15s, transform .15s;
+}
+a.cta:hover, a.cta:focus-visible { background: #5c0000; transform: translateY(-1px); color: #fff; }
+a.cta .cta-title { display: block; font-size: 20px; font-weight: 700; }
+a.cta .cta-sub { display: block; font-size: 15px; opacity: .9; margin-top: 4px; }
