@@ -269,7 +269,7 @@ Email the Finance Committee Chair, Ayan Sarkar.
 | Name | Role | Recused from (Fall 2026) |
 |---|---|---|
 | Ayan Sarkar | Finance Committee Chair, 2026–27 | Agora, HIVE, RPD |
-| Likhitha Chintareddy | Finance Committee Member | PFA |
+| Likhitha Chintareddy | Finance Committee Member | None |
 | Tobias Oestreich | Finance Committee Member | None |
 | Adlai Politi | Finance Committee Member | None |
 | Mike Zhao | Finance Committee Member | None |
