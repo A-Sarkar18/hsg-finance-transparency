@@ -266,15 +266,15 @@ Email the Finance Committee Chair, Ayan Sarkar.
 
 ## Meet the Finance Committee
 
-| Name | Role |
-|---|---|
-| Ayan Sarkar | Finance Committee Chair, 2026–27 |
-| Likhitha Chintareddy | Finance Committee Member |
-| Tobias Oestreich | Finance Committee Member |
-| Adlai Politi | Finance Committee Member |
-| Mike Zhao | Finance Committee Member |
+| Name | Role | Recused from (Fall 2026) |
+|---|---|---|
+| Ayan Sarkar | Finance Committee Chair, 2026–27 | Agora, HIVE, RPD |
+| Likhitha Chintareddy | Finance Committee Member | PFA |
+| Tobias Oestreich | Finance Committee Member | None |
+| Adlai Politi | Finance Committee Member | None |
+| Mike Zhao | Finance Committee Member | None |
 
-All five members review every application, and each recuses from HSOs they belong to.
+All five members review every application, and each recuses from HSOs they belong to, lead or submitted for. A recused member does not score that HSO, and their score is left out of its average.
 
 ## Resources
 
